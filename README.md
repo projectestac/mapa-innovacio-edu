@@ -1,7 +1,14 @@
+## ATENCIÓ: REPOSITORI DE CODI FONT ARXIVAT ##
+Degut a la discontinuació del projecte per part del Departament d'Educació, aquest repositori es troba en mode de "només lectura" i ja no rep més actualitzacions des de desembre de 2026.
+Per trobar informació actualitzada sobre centres, programes, xarxes i projectes d'innovació educativa, consulteu el [portal web del Departament d'Educació i Formació Professional](https://educacio.gencat.cat).
+
+## ATTENTION: ARCHIVED SOURCE CODE REPOSITORY ##
+Due to the discontinuation of the project by the Department of Education, this repository is in "read-only" mode and has not received any updates since December 2026.
+For up-to-date information on schools, programs, networks, and educational innovation projects, please visit the [Department of Education and Vocational Training website](https://educacio.gencat.cat).
+
 # Map of pedagogical innovation in Catalonia
 
 https://innovacio.xtec.gencat.cat
-
 
 ## Description
 This application deals with five types of data:

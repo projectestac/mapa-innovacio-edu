@@ -1,3 +1,7 @@
+### v1.4.5 (2026-08-12)
+
+## Repository archived due to project discontinuation
+
 ### v1.4.4 (2026-09-08)
 #### Improvements
 - Upgrade dependencies
